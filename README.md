@@ -74,7 +74,7 @@ A full-stack restaurant management and digital menu platform with an admin dashb
 
 ### Alemitu Coffee Shop Menu
 
-A digital menu application for a coffee shop, built using modern web technologies.
+A digital menu application for a coffee shop, with an admin dashboard, cloud-hosted API and PostgreSQL database.
 
 [Repository](https://github.com/BBJ197/Alemitu-coffee-shop-menu) | [Live Demo](https://alemitu-coffee.pages.dev)
 
