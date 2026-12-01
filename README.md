@@ -70,13 +70,13 @@ Full-Stack Developer · AI & Robotics Enthusiast · Software engineering Student
 
 A full-stack restaurant management and digital menu platform with an admin dashboard, cloud-hosted API and PostgreSQL database.
 
-[Repository](https://github.com/YOUR_USERNAME/golden-plate-restaurant) | [Live Demo](https://golden-plate-restaurant.pages.dev)
+[Repository](https://github.com/BBJ197/golden-plate-restaurant) | [Live Demo](https://golden-plate-restaurant.pages.dev)
 
 ### Alemitu Coffee Shop Menu
 
 A digital menu application for a coffee shop, built using modern web technologies.
 
-[Repository](https://github.com/YOUR_USERNAME/Alemitu-coffee-shop-menu)
+[Repository](https://github.com/BBJ197/Alemitu-coffee-shop-menu) | [Live Demo](https://alemitu-coffee.pages.dev)
 
 ### Akew Tutor
 
@@ -88,7 +88,7 @@ A tutoring platform with separate frontend and backend systems built using TypeS
 
 An AI-powered attendance management system with facial recognition, staff registration, attendance reports, absence tracking and email notifications.
 
-[Repository](https://github.com/YOUR_USERNAME/Face-recognition-based-attendance-system)
+[Repository](https://github.com/BBJ197/Face-recognition-based-attendance-system)
 
 ### Alemitu — Amharic Home Assistant
 
