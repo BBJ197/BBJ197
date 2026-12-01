@@ -13,8 +13,8 @@ Full-Stack Developer · AI & Robotics Enthusiast · Software engineering Student
   <a href="mailto:beamlakbekele197@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+   <a href="https://www.linkedin.com/in/beamlak-bekele-8b9134308/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://alemitu-coffee.pages.dev">
     <img src="https://img.shields.io/badge/Live_Project-00B8D4?style=for-the-badge&logo=cloudflare&logoColor=white" />
@@ -107,12 +107,12 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 ## GitHub Stats & Streak
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BBJ197&theme=tokyonight" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BBJ197&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=BBJ197&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -120,7 +120,7 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 ## Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BBJ197&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
@@ -129,8 +129,8 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BBJ197/BBJ197/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/BBJ197/BBJ197/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
@@ -146,7 +146,7 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=BBJ197&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" />
 </p>
 
 <h3 align="center">
