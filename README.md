@@ -80,7 +80,7 @@ A digital menu application for a coffee shop, with an admin dashboard, cloud-hos
 
 ### Akew Tutor
 
-A tutoring platform with separate frontend and backend systems built using TypeScript.
+A tutoring platform with separate frontend and backend systems built using TypeScript (in progress).
 
 [Frontend](https://github.com/AkewTutor/frontend) | [Backend](https://github.com/AkewTutor/backend)
 
