@@ -117,24 +117,6 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 
 ---
 
-## Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BBJ197&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-## Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BBJ197/BBJ197/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/BBJ197/BBJ197/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
 
 ## Currently Learning
 
@@ -144,10 +126,6 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 - Artificial intelligence and machine learning
   
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=BBJ197&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" />
-</p>
 
 <h3 align="center">
   Build. Learn. Innovate. Repeat.
