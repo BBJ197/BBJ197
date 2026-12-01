@@ -2,7 +2,7 @@
 <h1 align="center">Hey, I'm Beamlak Bekele</h1>
 
 <h3 align="center">
-Full-Stack Developer · AI & Robotics Enthusiast · Engineering Student
+Full-Stack Developer · AI & Robotics Enthusiast · Software engineering Student
 </h3>
 
 <p align="center">
