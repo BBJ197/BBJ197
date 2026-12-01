@@ -47,7 +47,7 @@ Full-Stack Developer · AI & Robotics Enthusiast · Software engineering Student
 ### Frontend & Backend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,flask" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express" />
 </p>
 
 ### Databases
@@ -59,7 +59,7 @@ Full-Stack Developer · AI & Robotics Enthusiast · Software engineering Student
 ### AI, Robotics & Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino,opencv,git,github,vscode,postman,blender,unreal" />
+  <img src="https://skillicons.dev/icons?i=arduino,opencv,git,github,vscode,postman" />
 </p>
 
 ---
