@@ -84,19 +84,12 @@ A tutoring platform with separate frontend and backend systems built using TypeS
 
 [Frontend](https://github.com/AkewTutor/frontend) | [Backend](https://github.com/AkewTutor/backend)
 
-### Face Recognition Attendance System
-
-An AI-powered attendance management system with facial recognition, staff registration, attendance reports, absence tracking and email notifications.
-
-[Repository](https://github.com/BBJ197/Face-recognition-based-attendance-system)
-
-### Alemitu — Amharic Home Assistant
-
-An intelligent home automation system supporting Amharic voice and text commands for controlling connected devices.
 
 ### Smart AI RC Car
 
 An AI-powered robotic vehicle using computer vision and traffic sign recognition to support intelligent driving decisions.
+
+[Repository](https://github.com/BBJ197/Road_Sign_Assistant)
 
 ---
 
