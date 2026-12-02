@@ -104,16 +104,18 @@ An AI-powered robotic vehicle using computer vision and traffic sign recognition
 
 ---
 
+
 ## GitHub Stats & Streak
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BBJ197&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BBJ197&theme=tokyonight" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=BBJ197&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&cache_seconds=21600" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BBJ197&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=21600" />
 </p>
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=BBJ197&theme=tokyonight&hide_border=true" />
 </p>
+
 
 ---
 
